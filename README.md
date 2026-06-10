@@ -54,10 +54,8 @@ consumer.py
 
 ### Partition Rebalancing
 
-Consumer Instance 1:
 ![Partition Rebalancing](Screenshots/partion_rebalance2.png)
 
-Consumer Instance 2:
 ![Partition Rebalancing](Screenshots/partiton_rebalance1.png)
 
 ### Poison Message Handling
